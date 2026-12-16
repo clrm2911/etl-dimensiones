@@ -1,0 +1,2 @@
+texto;valor_max;mensaje
+El valor mas alto de la variable daily_screen_time_minutes con las condiciones establecidas: ;401;

@@ -1,0 +1,34 @@
+{
+  "variables": [
+    {
+      "name": "USUARIOS_CSV",
+      "value": "muestra_social_media_user_behavior_1000.csv",
+      "description": "CSV de usuarios dentro de data/. Usa social_media_user_behavior.csv si tienes el archivo completo"
+    },
+    {
+      "name": "DB_HOST",
+      "value": "localhost",
+      "description": "Host de MySQL"
+    },
+    {
+      "name": "DB_PORT",
+      "value": "3306",
+      "description": "Puerto de MySQL"
+    },
+    {
+      "name": "DB_SCHEMA",
+      "value": "redes_sociales",
+      "description": "Base de datos destino (debe coincidir con sql/schema.sql)"
+    },
+    {
+      "name": "DB_USER",
+      "value": "etl",
+      "description": "Usuario de MySQL"
+    },
+    {
+      "name": "DB_PASSWORD",
+      "value": "cambia-esta-clave",
+      "description": "Clave de MySQL. Copia este archivo a env-local.json, que git ignora"
+    }
+  ]
+}

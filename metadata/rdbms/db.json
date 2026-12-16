@@ -1,0 +1,17 @@
+{
+  "rdbms": {
+    "MYSQL": {
+      "databaseName": "${DB_SCHEMA}",
+      "pluginId": "MYSQL",
+      "accessType": 0,
+      "hostname": "${DB_HOST}",
+      "password": "${DB_PASSWORD}",
+      "pluginName": "MySQL",
+      "port": "${DB_PORT}",
+      "attributes": {},
+      "manualUrl": "",
+      "username": "${DB_USER}"
+    }
+  },
+  "name": "db"
+}

@@ -1,0 +1,22 @@
+# Secretos y configuración local
+.env
+config/env-local.json
+config/*-local.json
+!config/*.example.json
+
+# Salidas generadas por las consultas
+output/
+
+# Hop: logs, auditoría y archivos de trabajo
+*.log
+audit/
+.hop/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dataset completo de usuarios: licencia sin confirmar, no se publica
+data/social_media_user_behavior.csv
